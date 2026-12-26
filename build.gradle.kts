@@ -1,5 +1,5 @@
 plugins {
-    kotlin("jvm") version "2.4.21"
+    kotlin("jvm") version "2.5.0"
     id("com.vanniktech.maven.publish") version "0.37.0"
 }
 
@@ -7,10 +7,10 @@ repositories {
     mavenCentral()
 }
 
-val ktorVersion = "3.6.2"
+val ktorVersion = "3.6.3"
 
 dependencies {
-    api("io.hibira:hibira-java:0.3.1")
+    api("io.hibira:hibira-java:0.4.0")
     api("io.ktor:ktor-server-core:$ktorVersion")
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-core:1.11.0")
 
